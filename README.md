@@ -1,6 +1,6 @@
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFFF&width=700&lines=Senior+Research+Scientist;Neuroimaging+%26+MRI+Pipeline+Builder;Longitudinal+Cohort+Analyst;Neuroscience+PhD)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=00BFFF&width=700&lines=Research+Scientist;Neuroimaging+%26+MRI+Pipeline+Builder;Longitudinal+Cohort+Analyst;Neuroscience+PhD)](https://git.io/typing-svg)
 
 # Travis Beckwith, PhD
 
@@ -19,26 +19,26 @@
 
 > *I turn my problems into programs. Neuroscience PhD. MRI pipelines, longitudinal data, reproducible science.*
 
-15+ years extracting signal from complex biomedical and neuroimaging datasets — as principal neuroimaging analyst on three NIH-funded longitudinal cohorts, postdoctoral fellow in neurotrauma, and now as a neurotechnology adviser and AI domain expert. I build the infrastructure that makes analyses reproducible, not just the analyses.
+15+ years extracting signal from complex biomedical and neuroimaging datasets, as principal neuroimaging analyst on three NIH-funded longitudinal cohorts, postdoctoral fellow in neurotrauma, neurotechnology consultant in 2025, and now as an AI domain expert. I build the infrastructure that makes analyses reproducible, not just the analyses.
 
-**11 peer-reviewed publications · 400 citations · h-index: 10**
+**11 peer-reviewed publications · 405 citations · h-index: 10**
 
 ---
 
 ## 🧠 What I Work On
 
 ```
-Multimodal MRI Analysis    →  fMRI · DTI · MRS · Volumetric
-Pipeline Development       →  Containerized · HPC · BIDS-compliant
-Longitudinal Modeling      →  Mixed-effects · MLM · Brain-behavior
-AI & Neurotechnology       →  Model evaluation · Neurofeedback · Protocol design
+Multimodal MRI Analysis      fMRI · DTI · MRS · Volumetric
+Pipeline Development         Containerized · HPC · BIDS-compliant
+Longitudinal Modeling        Mixed-effects · MLM · Brain-behavior
+AI & Neurotechnology         Model evaluation · Neurofeedback · Protocol design
 ```
 
 ---
 
 ## 🛠️ Tools & Pipelines
 
-Organized by where each tool sits in a neuroimaging workflow — acquisition through analysis.
+Organized by where each tool sits in a neuroimaging workflow, from acquisition through analysis.
 
 **Data Acquisition & Conversion**
 
@@ -50,7 +50,7 @@ Organized by where each tool sits in a neuroimaging workflow — acquisition thr
 
 | Project | Description | Stack |
 |---|---|---|
-| [**dwiforge**](https://github.com/TravisBeckwith/dwiforge) | ML-enhanced DTI processing pipeline with checkpointing, structured logging, and automated QC — methods paper in preparation | Shell · Python |
+| [**dwiforge**](https://github.com/TravisBeckwith/dwiforge) | ML-enhanced DTI processing pipeline with checkpointing, structured logging, and automated QC; methods paper in preparation | Shell · Python |
 
 **Extraction & Tabulation**
 
@@ -64,16 +64,16 @@ Organized by where each tool sits in a neuroimaging workflow — acquisition thr
 | Project | Description | Stack |
 |---|---|---|
 | [**neuromediate**](https://github.com/TravisBeckwith/neuromediate) | Mediation analysis framework for MRI data | Python |
-| [**data-trance**](https://github.com/TravisBeckwith/data-trance) | Config-driven pipeline that diagnoses a column's distribution (skew, kurtosis, normality) before touching it, then recommends and applies the least-lossy appropriate transform — rule-based, ML, or DL recommender methods | Python |
+| [**data-trance**](https://github.com/TravisBeckwith/data-trance) | Config-driven pipeline that diagnoses a column's distribution (skew, kurtosis, normality) before touching it, then recommends and applies the least-lossy appropriate transform; rule-based, ML, or DL recommender methods | Python |
 
 **Novel Methods & Simulation**
 
 | Project | Status | Description | Stack |
 |---|---|---|---|
-| [**SMILD**](https://github.com/TravisBeckwith/SMILD) | 🚧 Active — POC validated; production two-branch solver (RotInv/LEMONADE) and ABCD Study validation in progress | Novel voxelwise reliability measure for the Standard Model diffusion-MRI degeneracy — quantifies whether biophysical microstructure estimates (NODDI, SMT, WMTI) are actually identifiable from the data. Theory paper in `docs/` | Python |
-| [**krige-bold**](https://github.com/TravisBeckwith/krige-bold) | 🧪 Pilot — synthetic-data validated (incl. ablation vs. rank-truncation alone); not yet benchmarked on real fMRI or against MPPCA/NORDIC | Geostatistical Functional Denoising for fMRI BOLD time series — combines Marchenko–Pastur random-matrix theory (objective signal/noise rank selection) with per-component functional kriging (spatially-varying smoothing) in place of one fixed isotropic kernel | Python |
-| [**NERVES**](https://github.com/TravisBeckwith/NERVES) | ✅ Verified — core NDE math independently checked 3 ways; 2 real bugs found & fixed (report-writing crash, FA mislabeling); CI added | Normalized Entropy Representation of Voxelwise Eigenvalue Spectra for microstructural diffusion mapping | Python |
-| [**kinetispect**](https://github.com/TravisBeckwith/kinetispect) | 🚧 Active | fMRS simulator for functional magnetic resonance spectroscopy | — |
+| [**SMILD**](https://github.com/TravisBeckwith/SMILD) | 🚧 Active: proof of concept verified on synthetic data; production two-branch solver (RotInv/LEMONADE) and ABCD Study validation planned (pending data access) | Novel voxelwise reliability measure for the Standard Model diffusion-MRI degeneracy; quantifies whether biophysical microstructure estimates (NODDI, SMT, WMTI) are actually identifiable from the data. Theory paper in `docs/` | Python |
+| [**krige-bold**](https://github.com/TravisBeckwith/krige-bold) | 🧪 Pilot: synthetic-data validated (incl. ablation vs. rank-truncation alone); not yet benchmarked on real fMRI or against MPPCA/NORDIC | Geostatistical Functional Denoising for fMRI BOLD time series; combines Marchenko–Pastur random-matrix theory (objective signal/noise rank selection) with per-component functional kriging (spatially-varying smoothing) in place of one fixed isotropic kernel | Python |
+| [**NERVES**](https://github.com/TravisBeckwith/NERVES) | ✅ Verified: core NDE math independently checked 3 ways; 2 real bugs found & fixed (report-writing crash, FA mislabeling); CI added | Normalized Entropy Representation of Voxelwise Eigenvalue Spectra for microstructural diffusion mapping | Python |
+| [**kinetispect**](https://github.com/TravisBeckwith/kinetispect) | 🚧 Active | fMRS simulator for functional magnetic resonance spectroscopy | |
 
 **Infrastructure & Utilities**
 
@@ -86,17 +86,17 @@ Organized by where each tool sits in a neuroimaging workflow — acquisition thr
 
 | Project | Description | Stack |
 |---|---|---|
-| [**surveykit-ml**](https://github.com/TravisBeckwith/surveykit-ml) | Statistical analysis and machine learning toolkit for survey data — factor analysis, reliability testing, group comparisons, and classification/clustering for reproducible research pipelines | Python |
+| [**surveykit-ml**](https://github.com/TravisBeckwith/surveykit-ml) | Statistical analysis and machine learning toolkit for survey data: factor analysis, reliability testing, group comparisons, and classification/clustering for reproducible research pipelines | Python |
 
 ---
 
 ## 📚 Other Projects
 
-Outside the neuroimaging stack — writing, tooling, and career-adjacent projects.
+Outside the neuroimaging stack: writing, tooling, and career-adjacent projects.
 
 | Project | Description | Stack |
 |---|---|---|
-| [**Comprehensive-Stats-Book**](https://github.com/TravisBeckwith/Comprehensive-Stats-Book) | In-depth statistics reference document | — |
+| [**Comprehensive-Stats-Book**](https://github.com/TravisBeckwith/Comprehensive-Stats-Book) | In-depth statistics reference document | |
 | [**gistcv**](https://github.com/TravisBeckwith/gistcv) | Uses your resume/CV to generate job search terms | JavaScript |
 | [**NeuroVersatilist**](https://github.com/TravisBeckwith/NeuroVersatilist) | Website | HTML |
 
@@ -106,10 +106,11 @@ Outside the neuroimaging stack — writing, tooling, and career-adjacent project
 
 **Beckwith TJ**, Dietrich KN, Wright JP, Altaye M, Cecil KM. (2021). Criminal arrests associated with reduced regional brain volumes in an adult population with documented childhood lead exposure. *Environmental Research*, 201: 111559.
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.envres.2021.111559-blue)](https://doi.org/10.1016/j.envres.2021.111559)
+Cited in a 2026 amicus brief filed by the American Academy of Pediatrics and others in the D.C. Circuit ([AWWA v. EPA](https://www.nrdc.org/sites/default/files/2026-04/2026-04-17_AAP_Corrected_Final_Amicus_Brief.pdf)).
 
 **Beckwith T**, Cecil K, Altaye M, et al. (2020). Reduced gray matter volume and cortical thickness associated with traffic-related air pollution in a longitudinally studied pediatric cohort. *PLOS ONE*, 15(1): e0228092.
 [![DOI](https://img.shields.io/badge/DOI-10.1371%2Fjournal.pone.0228092-blue)](https://doi.org/10.1371/journal.pone.0228092)
-Altmetric Attention Score 425 (top 5% of all research outputs); covered by Reuters, Daily Mail, and ScienceDaily.
+Altmetric Attention Score 431 (top 5% of all research outputs); covered by Reuters, Daily Mail, and ScienceDaily.
 
 **Beckwith TJ**, Dietrich KN, Wright JP, Altaye M, Cecil KM. (2018). Reduced regional volumes associated with total psychopathy scores in an adult population with childhood lead exposure. *Neurotoxicology*, 67: 1–26.
 [![DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.neuro.2018.04.004-blue)](https://doi.org/10.1016/j.neuro.2018.04.004)
@@ -131,7 +132,7 @@ Altmetric Attention Score 425 (top 5% of all research outputs); covered by Reute
 
 **Neuroimaging:** FSL · AFNI · FreeSurfer · fMRIPrep · SPM · MRtrix3 · ANTs · dipy
 
-**Programming:** Python · R · MATLAB · Bash · SQL
+**Programming:** Python · R · SAS · MATLAB · Bash
 
 **Infrastructure:** Docker · Singularity · HPC/SLURM · BIDS · Git
 
@@ -143,9 +144,8 @@ Altmetric Attention Score 425 (top 5% of all research outputs); covered by Reute
 
 ## 📍 Currently
 
-- 🧬 **Neurotechnology Adviser** @ [MetaBrain Labs](https://metabrainlabs.com) — Pilot study design and neuroscience integration for an AI-powered cognitive performance platform
-- 🤖 **Subject Matter Expert (Oracle)** @ [Outlier](https://outlier.ai) — Neuroscience and biomedical AI model training and evaluation
-- 🔭 Building open-source neuroimaging infrastructure
+- 🤖 **Subject Matter Expert (Oracle)** @ [Outlier](https://outlier.ai): Neuroscience and biomedical AI model training and evaluation
+- 🔭 **Independent software development:** open-source neuroimaging tools
 
 ---
 
